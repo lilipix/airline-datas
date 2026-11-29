@@ -234,7 +234,7 @@ flowchart LR
 - analyse horaire et quotidienne ;
 - compaction des tables Delta avec `OPTIMIZE`.
 
-Les données météo intégrées sont utilisées sous forme d'indicateur `weather_delay`. Pour une analyse réellement météorologique, il faudrait ajouter une source externe comme NOAA avec température, précipitations, vent ou visibilité.
+Les notebooks J1 et J2 intègrent déjà les observations horaires [NOAA ISD-Lite](https://noaa-isd-pds.s3.amazonaws.com/isd-lite/isd-lite-format.txt) de 2015 : elles sont associées dans Silver à la station proche de l'aéroport de départ et à l'heure programmée du vol. Ces relevés comprennent notamment la température, le vent, la pression et les précipitations. Ils sont disponibles pour l'analyse, mais ne sont pas encore représentés dans les graphiques du tableau de bord. Les analyses Gold qui utilisent `weather_delay` s'appuient, elles, sur la cause de retard déclarée dans le jeu de vols, et non sur les observations NOAA.
 
 ### Traité dans le notebook J4
 
